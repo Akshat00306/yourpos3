@@ -9,3 +9,4 @@ Ethical clone of the layout/flow. Replace ALL text/images/brands with your own.
 
 ## Deploy
 Push to GitHub then import on Vercel.
+# crazy-pos
